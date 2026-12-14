@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-mode="proc" data-page="proc">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>لوحة متابعة شركة النخبوي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/boot.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="sar-symbol" viewBox="0 1 330 368"><path fill="currentColor" d="M194.0 368.7C194.0 368.5 194.7 364.3 195.5 359.4C198.5 342.3 203.9 327.3 207.4 326.4C214.2 324.7 329.6 300.4 329.8 300.6C330.0 300.7 329.4 304.8 328.6 309.8C326.9 319.6 322.8 333.4 320.0 339.0L318.2 342.5L257.4 355.4C223.9 362.5 195.9 368.5 195.2 368.7C194.6 369.0 194.0 369.0 194.0 368.7ZM0.5 336.3C1.6 328.3 5.1 314.9 8.2 306.8C10.4 300.9 11.7 298.9 13.3 298.5C19.1 297.2 114.8 277.0 115.4 277.0C115.7 277.0 116.0 265.8 116.0 252.0C116.0 238.2 115.6 227.0 115.2 227.0C114.7 227.0 93.3 231.5 67.5 237.0C41.7 242.5 20.1 247.0 19.5 247.0C17.0 247.0 22.6 221.5 27.6 210.3C28.8 207.4 30.3 205.0 30.8 205.0C31.5 205.0 108.4 188.8 113.8 187.5L116.0 187.0L116.0 109.7L116.0 32.5L126.7 22.0C136.2 12.8 151.5 1.0 154.1 1.0C154.6 1.0 155.0 37.3 155.0 89.5C155.0 173.1 155.1 178.0 156.8 178.0C157.7 178.0 166.5 176.3 176.2 174.3L194.0 170.6L194.0 111.0L194.0 51.5L204.2 41.5C212.7 33.1 229.9 20.0 232.4 20.0C232.7 20.0 233.0 52.0 233.0 91.1L233.0 162.2L235.2 161.7C248.4 158.6 329.2 141.9 329.6 142.2C331.1 143.7 322.4 177.7 319.2 182.6C318.8 183.2 300.9 187.4 279.5 191.9C258.1 196.4 238.8 200.6 236.7 201.1L233.0 202.1L233.0 221.5C233.0 237.5 233.3 241.0 234.4 241.0C235.2 241.0 256.8 236.5 282.6 231.0C308.3 225.5 329.5 221.2 329.8 221.4C330.0 221.6 329.4 225.8 328.5 230.7C325.2 248.4 320.1 262.5 316.7 263.4C310.9 264.8 196.1 289.0 195.1 289.0C194.3 289.0 194.0 278.5 194.0 249.4C194.0 218.1 193.7 209.9 192.8 210.2C192.1 210.5 183.3 212.4 173.2 214.5L155.0 218.4L155.0 242.7C155.0 263.4 154.8 267.6 153.3 270.3C149.3 278.1 129.9 305.9 126.0 309.4C123.7 311.5 119.9 314.1 117.6 315.1C115.3 316.1 88.9 322.1 58.9 328.5C29.0 334.8 3.5 340.2 2.2 340.5C-0.1 341.1 -0.1 340.9 0.5 336.3Z"/></symbol></svg>
+
+<main class="login" id="login" hidden>
+  <div class="login-card">
+    <div class="login-logo"><img src="img/logo.png" alt="شعار شركة النخبوي"></div>
+    <div class="login-brand">
+      <div><div class="login-org">شركة النخبوي</div><div class="login-sub">لوحة المتابعة</div></div>
+    </div>
+    <div class="seg seg-login" role="group" aria-label="اختر اللوحة">
+      <button type="button" class="seg-opt" data-mode="proc">المشتريات</button>
+      <button type="button" class="seg-opt" data-mode="maint">الصيانة</button>
+    </div>
+    <h1 class="login-title" id="loginTitle">تسجيل الدخول</h1>
+
+    <form id="loginForm" class="login-form" novalidate>
+      <label class="fld"><span>البريد الإلكتروني</span>
+        <input type="email" id="loginEmail" autocomplete="username" placeholder="name@example.com"></label>
+      <label class="fld"><span>كلمة المرور</span>
+        <input type="password" id="loginPass" autocomplete="current-password" placeholder="••••••••"></label>
+      <button class="btn btn-primary btn-block" type="submit">تسجيل الدخول</button>
+      <p class="form-msg" id="loginMsg" role="status"></p>
+      <button type="button" class="link-btn" id="forgotBtn">نسيت كلمة المرور؟</button>
+    </form>
+
+    <form id="resetForm" class="login-form" hidden novalidate>
+      <p class="login-hint">اكتب بريدك، وسيصلك رابط لاختيار كلمة مرور جديدة.</p>
+      <label class="fld"><span>البريد الإلكتروني</span>
+        <input type="email" id="resetEmail" autocomplete="username" placeholder="name@example.com"></label>
+      <button class="btn btn-primary btn-block" type="submit">إرسال رابط الاسترجاع</button>
+      <p class="form-msg" id="resetMsg" role="status"></p>
+      <button type="button" class="link-btn" id="openNewPass" hidden>فتح رابط الاسترجاع (محاكاة)</button>
+      <button type="button" class="link-btn" id="resetBack">رجوع لتسجيل الدخول</button>
+    </form>
+
+    <form id="newPassForm" class="login-form" hidden novalidate>
+      <p class="login-hint">اختر كلمة مرور جديدة لحسابك.</p>
+      <label class="fld"><span>كلمة المرور الجديدة</span>
+        <input type="password" id="newPass1" autocomplete="new-password" placeholder="8 أحرف على الأقل"></label>
+      <label class="fld"><span>تأكيد كلمة المرور</span>
+        <input type="password" id="newPass2" autocomplete="new-password" placeholder="••••••••"></label>
+      <button class="btn btn-primary btn-block" type="submit">حفظ والدخول</button>
+      <p class="form-msg" id="newPassMsg" role="status"></p>
+    </form>
+    <p class="login-hint" id="demoNote" hidden><span class="demo-badge">وضع العرض</span> أي بريد وكلمة مرور تفتح اللوحة ببيانات تجريبية.</p>
+    <div class="login-foot2">
+      <div class="rights">© 2026 جميع الحقوق محفوظة لشركة النخبوي.</div>
+    </div>
+  </div>
+</main>
+
+<div class="app" id="app" hidden>
+  <aside class="side" aria-label="القائمة الرئيسية">
+    <div class="side-brand">
+      <span class="side-logo"><img src="img/logo.png" alt="شعار شركة النخبوي"></span>
+      <div class="side-txt"><div class="side-org">شركة النخبوي</div><div class="side-sub">لوحة المتابعة</div></div>
+      <button type="button" class="side-toggle" id="sideToggle" data-act="sideToggle" aria-expanded="true" aria-label="طيّ القائمة" title="طيّ القائمة"><span data-icon="chevR"></span></button>
+    </div>
+    <div class="seg seg-side" role="group" aria-label="اختر اللوحة">
+      <button type="button" class="seg-opt" data-mode="proc">المشتريات</button>
+      <button type="button" class="seg-opt" data-mode="maint">الصيانة</button>
+    </div>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="side-user">
+      <span class="avatar" aria-hidden="true" data-bind="avatar">س</span>
+      <div class="side-user-txt"><div class="side-name" data-bind="userName">سلمان الراشد</div><div class="side-role" data-bind="roleName">مدير</div></div>
+      <button type="button" class="btn-settings" data-act="settings" title="الإعدادات"><span data-icon="gear"></span><span class="side-txt">الإعدادات</span></button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <main id="screen" tabindex="-1"></main>
+    <footer class="site-foot">
+      <div class="foot-logo"><img src="img/logo.png" alt="شعار شركة النخبوي"></div>
+      <div class="rights">© 2026 جميع الحقوق محفوظة لشركة النخبوي.</div>
+    </footer>
+  </div>
+
+  <nav class="bnav" aria-label="التنقل">
+    <button type="button" class="bnav-item" data-go="overview"><span data-icon="home"></span><span>الرئيسية</span></button>
+    <button type="button" class="bnav-item" data-go="records"><span data-icon="list"></span><span>العمليات</span></button>
+    <button type="button" class="bnav-plus" data-act="add" aria-label="إضافة عملية جديدة"><span data-icon="plus"></span></button>
+    <button type="button" class="bnav-item" data-go="reports"><span data-icon="chart"></span><span>التقارير</span></button>
+    <button type="button" class="bnav-item" data-act="more"><span data-icon="dots"></span><span>المزيد</span></button>
+  </nav>
+</div>
+
+<div id="modalRoot"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="comboPanel" class="combo-panel" role="listbox" hidden></div>
+<div id="notesTip" role="tooltip"></div>
+<div id="colPop" class="colpop" role="dialog" aria-label="فلتر العمود" hidden></div>
+
+<aside class="client" id="client" aria-label="عرض العميل">
+  <button type="button" class="client-toggle" id="clientToggle" aria-expanded="false">عرض العميل</button>
+  <div class="client-body" id="clientBody" hidden>
+    <div class="client-row"><span class="client-lbl">الدور</span>
+      <div class="seg seg-mini" role="group" aria-label="الدور">
+        <button type="button" class="seg-opt" data-role="admin">مدير</button>
+        <button type="button" class="seg-opt" data-role="user">مستخدم</button>
+        <button type="button" class="seg-opt" data-role="viewer">مطّلع</button>
+      </div></div>
+    <div class="client-row"><span class="client-lbl">اللوحة</span>
+      <div class="seg seg-mini" role="group" aria-label="اللوحة">
+        <button type="button" class="seg-opt" data-mode="proc">المشتريات</button>
+        <button type="button" class="seg-opt" data-mode="maint">الصيانة</button>
+      </div></div>
+    <div class="client-row"><span class="client-lbl">الوضع</span>
+      <div class="seg seg-mini" role="group" aria-label="الوضع">
+        <button type="button" class="seg-opt" data-theme-set="light">فاتح</button>
+        <button type="button" class="seg-opt" data-theme-set="dark">داكن</button>
+      </div></div>
+    <button type="button" class="btn btn-ghost btn-sm" id="simColleague">محاكاة تعديل من زميل</button>
+  </div>
+</aside>
+
+<script src="js/config.js"></script>
+<script src="js/core/icons.js"></script>
+<script src="js/core/fields.js"></script>
+<script src="js/core/demo-data.js"></script>
+<script src="js/core/cache.js"></script>
+<script src="js/core/app.js"></script>
+<script src="js/ui/dropdowns.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/reports/report-book.js"></script>
+<script src="js/reports/export.js"></script>
+<script src="js/ui/screens.js"></script>
+<script src="js/ui/modals.js"></script>
+<script src="js/ui/main.js"></script>
+</body>
+</html>

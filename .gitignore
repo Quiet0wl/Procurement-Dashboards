@@ -1,0 +1,7 @@
+node_modules/
+.env
+.netlify/
+email-preview/
+
+# Built site for Netlify, kept locally only
+deploy/
