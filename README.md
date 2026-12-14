@@ -4,6 +4,8 @@ Two dashboards in one app, procurement and maintenance, for tracking spending, s
 
 > Portfolio demo. All companies, vendors and amounts are invented. The production version runs for a real organisation and is not public.
 
+**Live demo: [procurement-dashboards-demo.netlify.app](https://procurement-dashboards-demo.netlify.app)** (any email and password)
+
 ![Procurement overview](screenshots/overview.png)
 
 ## Features
