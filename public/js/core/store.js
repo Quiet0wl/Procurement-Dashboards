@@ -65,10 +65,12 @@ const DemoStore = (() => {
       return { user: { id: me.id, email: me.email } };
     },
     onAuthChange(){},
-    async signIn(email){ const u = db.profiles.find(p => p.email === String(email).trim().toLowerCase()); me = u || db.profiles[0]; setSession(); return {}; },
+    signInAs(role){
+      const { id } = DEMO_USERS.find(u => u.role === role);
+      me = db.profiles.find(p => p.id === id) || db.profiles[0];
+      this.setDemoRole(role);
+    },
     async signOut(){ try{ sessionStorage.removeItem(SESSION_KEY); }catch(e){} return {}; },
-    async sendReset(){ return {}; },
-    async setNewPassword(){ return {}; },
     async changePassword(current){ return current ? {} : { error: { message: 'wrong' } }; },
     async updateMyName(name){ me.full_name = name; save(); return {}; },
     async loadMe(){ return { id: me.id, email: me.email, name: me.full_name, role: me.role, maintAdmin: false }; },

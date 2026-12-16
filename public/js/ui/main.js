@@ -244,6 +244,7 @@ const ACTIONS = {
   sideToggle: toggleSide,
   more: openMore,
   settings: () => { closeModal(); openSettings(); },
+  enterAs: (d) => { Store.signInAs(d.as); S.meBy = {}; return enterApp(); },
   signOut: () => confirmSignOut(),
   excel: openExcel,
   phSearch: async () => { await go('records'); const el = document.getElementById('phSearch'); if(el) el.focus(); },
@@ -542,8 +543,8 @@ function showLogin(which){
   try{ sessionStorage.removeItem(ME_KEY); }catch(e){}
   document.getElementById('app').hidden = true;
   document.getElementById('login').hidden = false;
-  ['login', 'reset', 'newPass'].forEach(k => document.getElementById(k + 'Form').hidden = k !== which);
-  document.getElementById('loginTitle').textContent = which === 'login' ? 'تسجيل الدخول' : which === 'reset' ? 'استرجاع كلمة المرور' : 'كلمة مرور جديدة';
+  ['demo', 'login', 'reset', 'newPass'].forEach(k => document.getElementById(k + 'Form').hidden = k !== which);
+  document.getElementById('loginTitle').textContent = which === 'reset' ? 'استرجاع كلمة المرور' : which === 'newPass' ? 'كلمة مرور جديدة' : 'تسجيل الدخول';
   syncLogin();
 }
 function syncLogin(){
@@ -605,9 +606,7 @@ document.getElementById('loginForm').onsubmit = async (e) => {
   const { error } = await Store.signIn(email, pass);
   btn.disabled = false;
   if(error) return setMsg('loginMsg', 'تعذّر تسجيل الدخول — تحقّق من البريد وكلمة المرور');
-  setMsg('loginMsg', '');
-  if(!DEMO){ location.reload(); return; }
-  enterApp();
+  location.reload();
 };
 document.getElementById('forgotBtn').onclick = () => { document.getElementById('resetEmail').value = document.getElementById('loginEmail').value.trim(); setMsg('resetMsg', ''); showLogin('reset'); document.getElementById('resetEmail').focus(); };
 document.getElementById('resetBack').onclick = () => showLogin('login');
@@ -621,11 +620,9 @@ document.getElementById('resetForm').onsubmit = async (e) => {
   const { error } = await Store.sendReset(email);
   if(error && /rate|limit|seconds/i.test(error.message || '')) setMsg('resetMsg', 'طلبات كثيرة خلال وقت قصير — انتظر قليلًا ثم حاول مجددًا');
   else setMsg('resetMsg', 'إذا كان البريد مسجّلًا لدينا فسيصلك رابط الاسترجاع خلال دقائق. تحقّق من البريد غير المرغوب أيضًا.', true);
-  if(DEMO) document.getElementById('openNewPass').hidden = false;
   let left = 60; const label = btn.textContent;
   const t = setInterval(() => { btn.textContent = `إعادة الإرسال بعد ${left--} ث`; if(left < 0){ clearInterval(t); btn.textContent = label; btn.disabled = false; } }, 1000);
 };
-document.getElementById('openNewPass').onclick = () => showLogin('newPass');
 document.getElementById('newPassForm').onsubmit = async (e) => {
   e.preventDefault();
   const a = document.getElementById('newPass1').value, b = document.getElementById('newPass2').value, btn = e.target.querySelector('button[type=submit]');
@@ -638,8 +635,7 @@ document.getElementById('newPassForm').onsubmit = async (e) => {
     return setMsg('newPassMsg', /different|same/i.test(error.message || '') ? 'اختر كلمة مرور مختلفة عن السابقة' : 'تعذّر الحفظ — اطلب رابطًا جديدًا وحاول مرة أخرى');
   }
   setMsg('newPassMsg', 'تم تغيير كلمة المرور ✓', true);
-  if(!DEMO){ setTimeout(() => location.reload(), 900); return; }
-  enterApp();
+  setTimeout(() => location.reload(), 900);
 };
 
 (async function boot(){
@@ -669,5 +665,5 @@ document.getElementById('newPassForm').onsubmit = async (e) => {
     enterApp(); return;
   }
   if(await Store.init()){ enterApp(); return; }
-  showLogin('login');
+  showLogin('demo');
 })();

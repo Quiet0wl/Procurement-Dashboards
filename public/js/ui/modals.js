@@ -672,7 +672,7 @@ async function confirmSignOut(){
   try{ if(window.AppCache) await AppCache.clearAll(); }catch(e){}
   await Store.signOut();
   if(!DEMO){ location.reload(); return; }
-  S.loggedIn = false; showLogin('login');
+  S.loggedIn = false; showLogin('demo');
 }
 
 async function openNewYear(){

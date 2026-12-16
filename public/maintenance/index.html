@@ -27,7 +27,13 @@
     </div>
     <h1 class="login-title" id="loginTitle">تسجيل الدخول</h1>
 
-    <form id="loginForm" class="login-form" novalidate>
+    <div id="demoForm" class="login-form" hidden>
+      <button type="button" class="btn btn-primary btn-block" data-act="enterAs" data-as="admin">الدخول بدور مدير</button>
+      <button type="button" class="btn btn-ghost btn-block" data-act="enterAs" data-as="user">الدخول بدور مستخدم</button>
+      <button type="button" class="btn btn-ghost btn-block" data-act="enterAs" data-as="viewer">الدخول بدور مطّلع</button>
+    </div>
+
+    <form id="loginForm" class="login-form" hidden novalidate>
       <label class="fld"><span>البريد الإلكتروني</span>
         <input type="email" id="loginEmail" autocomplete="username" placeholder="name@example.com"></label>
       <label class="fld"><span>كلمة المرور</span>
@@ -43,7 +49,6 @@
         <input type="email" id="resetEmail" autocomplete="username" placeholder="name@example.com"></label>
       <button class="btn btn-primary btn-block" type="submit">إرسال رابط الاسترجاع</button>
       <p class="form-msg" id="resetMsg" role="status"></p>
-      <button type="button" class="link-btn" id="openNewPass" hidden>فتح رابط الاسترجاع (محاكاة)</button>
       <button type="button" class="link-btn" id="resetBack">رجوع لتسجيل الدخول</button>
     </form>
 
@@ -56,7 +61,7 @@
       <button class="btn btn-primary btn-block" type="submit">حفظ والدخول</button>
       <p class="form-msg" id="newPassMsg" role="status"></p>
     </form>
-    <p class="login-hint" id="demoNote" hidden><span class="demo-badge">وضع العرض</span> أي بريد وكلمة مرور تفتح اللوحة ببيانات تجريبية.</p>
+    <p class="login-hint" id="demoNote" hidden><span class="demo-badge">وضع العرض</span> اختر دورًا لفتح اللوحة ببيانات تجريبية.</p>
     <div class="login-foot2">
       <div class="rights">© 2026 جميع الحقوق محفوظة لشركة النخبوي.</div>
     </div>

@@ -4,7 +4,7 @@ Two dashboards in one app, procurement and maintenance, for tracking spending, s
 
 > Portfolio demo. All companies, vendors and amounts are invented. The production version runs for a real organisation and is not public.
 
-**Live demo: [procurement-dashboards-demo.netlify.app](https://procurement-dashboards-demo.netlify.app)** (any email and password)
+**Live demo: [procurement-dashboards-demo.netlify.app](https://procurement-dashboards-demo.netlify.app)** (pick a role to enter)
 
 ![Procurement overview](screenshots/overview.png)
 
@@ -31,6 +31,6 @@ Two dashboards in one app, procurement and maintenance, for tracking spending, s
 npx http-server public -p 8080
 ```
 
-Open `http://localhost:8080` for procurement and `/maintenance/` for maintenance. The demo runs in the browser on sample data, with no backend. Any email and password sign in.
+Open `http://localhost:8080` for procurement and `/maintenance/` for maintenance. The demo runs in the browser on sample data, with no backend. Pick a role on the sign-in page to enter.
 
 © 2026 Quiet0wl. All rights reserved.
